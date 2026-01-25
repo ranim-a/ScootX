@@ -1,0 +1,295 @@
+:root {
+  --primary-color: #3d4145;
+  --secondary-color: #343a40;
+  --background-color: #f8f9fa;
+  --card-bg: #ffffff;
+  --theme-color: var(--primary-color);
+  --text-on-bg: #343a40;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--background-color);
+  color: var(--secondary-color);
+  transition: background-color 0.5s;
+  /* Background Image */
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center top;
+}
+header {
+  background-color: var(--secondary-color);
+  padding: 15px 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+nav a {
+  color: white;
+  font-weight: bold;
+  padding: 20px 20px;
+  text-decoration: none;
+  font-weight:700;
+  transition: color 1s;
+}
+nav a:hover {
+  color: var(--theme-color);
+}
+.login-btn {
+  background-color: var(--theme-color);
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  padding: 5px 15px;
+  transition: background-color 1s;
+}
+#content {
+  padding: 20px;
+  min-height: 80vh;
+  background-color: rgba(255, 255, 255, 0.319);
+  max-width: 1500px;
+  margin: 40px 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+/* Scooter page */
+.scooter-theme {
+  --theme-color: #5fdf7d;
+  background-image: url("img2.png");
+}
+/* Home page */
+.home-theme {
+  background-image: url("img5.png");
+}
+
+/* Bike page */
+.bike-theme {
+  --theme-color: #59a5f6;
+  background-image: url("img6.jpg");
+}
+/*payment page*/
+.payment-theme {
+  --theme-color: red;
+}
+/* About page */
+.about-theme {
+  background-image: url("img1.jpg");
+}
+/* Quad page */
+.quad-theme {
+  --theme-color: #fbad5f;
+  background-image: url("img4.jpg");
+  background-position: center bottom;
+}
+h1,
+h2,
+h3 {
+  color: var(--theme-color);
+}
+h1{
+  font-size: 40px;
+}
+/* rent now Button */
+.rent-link {
+    background-color: var(--theme-color);
+    color: white;
+    padding: 20px 25px; /* Matches original button padding */
+    border: none;
+    cursor: pointer;
+    width: 100%; /* Makes it full width */
+    display: block; /* Important: makes the <a> tag fill the width */
+    text-align: center; /* Centers the text */
+    border-radius: 20px;
+    font-size: 1em;
+    font-weight: bold; /* Added for emphasis */
+    text-decoration: none; /* Removes the underline from the link */
+    transition: background-color 1s;
+    box-sizing: border-box; /* Ensures padding is included in the width/height */
+}
+/* Catalogue display*/
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  padding-top: 20px;
+}
+.item-card {
+  background-color: var(--card-bg);
+  border: 1px solid #dee2e6;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 1s;
+}
+.item-card:hover {
+  transform: translateY(-5px);
+}
+.item-card img {
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+}
+.card-details {
+  padding: 20px;
+}
+/*Payment Page*/
+.payment-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-top: 20px;
+}
+.payment-map-section {
+  flex: 1;
+  min-width: 400px;
+}
+.payment-form-section {
+  flex: 1;
+  min-width: 400px;
+  padding: 20px;
+  background-color: var(--card-bg);
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(218, 35, 35, 0.1);
+}
+.location-map {
+  height: 300px;
+  background-image: url("maps.jpg");
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2em;
+  color: var(--secondary-color);
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+.payment-option-btn {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 1s;
+}
+.cash-btn {
+  background-color: red;
+  color: rgb(255, 255, 255);
+}
+.cash-btn:hover {
+  background-color: red;
+}
+.card-form-container {
+  padding: 10px 0;
+}
+.card-form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 0.9em;
+}
+.card-form input[type="text"],
+.login-form input[type="text"],
+.login-form input[type="password"],
+.register-form input[type="text"],
+.register-form input[type="email"],
+.register-form input[type="password"],
+.register-form input[type="date"]{
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #ced4da;
+  border-radius: 50px;
+  box-sizing: border-box;
+}
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+.form-group {
+  flex: 1;
+}
+.confirm-btn {
+  margin-top: 20px;
+  padding: 15px;
+  font-size: 1.1em;
+}
+/* login */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(117, 121, 117, 0.66);
+}
+.modal-content {
+  background-color: #fefefe;
+  margin: 15% auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+  max-width: 400px;
+  border-radius: 8px;
+  position: relative;
+}
+.close-btn {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+.close-btn:hover,
+.close-btn:focus {
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+}
+.login-form button {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 10px 15px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  border-radius: 20px;
+  font-size: 1em;
+}
+.login-form button:hover {
+  opacity: 0.9;
+}
+/*create account*/
+.register-form button {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 10px 15px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  border-radius: 20px;
+  font-size: 1em;
+}
+.register-form button:hover {
+  opacity: 0.9;
+}
+/*Footer*/
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: var(--secondary-color);
+  color: white;
+  font-size: 0.8em;
+}
